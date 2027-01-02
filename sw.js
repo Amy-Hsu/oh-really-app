@@ -1,7 +1,7 @@
 /* Oh Really?: keeps a copy of the page on the device, so it opens without internet.
    Only this site's own files and its fonts are stored.
    The build replaces __VERSION__, so phones and tablets pick up the new files after an update. */
-const CACHE = 'oh-really-08846e3a15c8', FONTS = 'oh-really-fonts';
+const CACHE = 'oh-really-c1008a8d57aa', FONTS = 'oh-really-fonts';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
